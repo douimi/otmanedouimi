@@ -139,7 +139,7 @@ ${t.jobs.map((j, i) => chap(i ? '' : 'experience', ['pipeline', 'letter', 'chart
 ${chap('formation', 'stairs', '#f3b8a0', '#2a0f06', txt(`<h2>${t.edu[0]}</h2><ul class="edu">${t.edu[1].map(([d, n, w]) => `<li><span>${d}</span><div><b>${n}</b>${w}</div></li>`).join('')}</ul>`))}
 ${chap('competences', 'planet', '#143a3a', '#f1fffb', txt(`<h2>${t.skillsTitle}</h2><p>${t.skillsTip}</p><div class="skills" role="group" aria-label="${t.skillsLabel}">${t.skills.map(([a, b], i) => `<button type="button" data-g="${i}"><b>${a}</b><span>${b}</span></button>`).join('')}</div>`, 1))}
 ${chap('contact', 'wave', '#ff6a2b', '#1b0d05', `<div class="end">
-      <img src="/img/otmane.webp" width="640" height="800" alt="${t.contact[2]}" decoding="async">
+      <img src="/img/portrait.webp" width="500" height="625" alt="${t.contact[2]}" decoding="async">
       <div><h2 class="big">${t.contact[0]}</h2><p>${t.contact[1]}</p>
       <p class="cta">${ext(WA, 'WhatsApp')}<a class="btn btn--line" href="tel:${TEL.replace(/ /g, '')}">${TEL}</a><a class="btn btn--line" href="mailto:${MAIL}">${MAIL}</a>${ext('https://www.linkedin.com/in/otmane-douimi', 'LinkedIn', 'btn btn--line')}<a class="btn btn--line" href="${t.cv[1]}" download>${t.cv[0]}</a></p></div>
     </div>`, 'chap--end')}
