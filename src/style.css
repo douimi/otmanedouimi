@@ -170,3 +170,13 @@ h2+.role{margin-top:16px}h2+.role+p{margin-top:12px}
 @media (min-width:821px) and (max-height:760px){#projet h2{font-size:clamp(30px,2.9vw,40px)}#projet h2+p{margin-top:12px}#lead legend{position:absolute;clip-path:inset(50%)}#lead fieldset{position:relative}#lead textarea{height:54px}}
 @media (max-width:820px){.hero__cta{gap:8px}.hero__cta .btn{padding:12px;font-size:14px;font-stretch:88%;flex:1 1 auto}}
 @media (max-width:380px){.bar__name{font-size:12.5px}.bar nav{gap:5px}.bar nav .wa{padding:12px 9px;font-size:13px}}
+
+.term{margin-top:22px;padding:16px 20px;border-radius:18px;background:#10201c;color:#eaf5ef;font:500 15px/1.62 ui-monospace,'Cascadia Code',Consolas,Menlo,monospace}
+.term>p::before{content:'$ ';color:#ff8a57}
+.term>p{font-weight:700}
+.term div{display:grid;grid-template-columns:7.2em 1fr;gap:10px}
+.term dt{color:#7ff5d8}.term dd{margin:0}
+.term+.cta{margin-top:20px}
+#profil h2{font-size:clamp(30px,3.6vw,56px)}
+@media (min-width:821px) and (max-height:800px){#profil h2{font-size:clamp(28px,2.8vw,38px)}#profil h2+p{margin-top:12px;font-size:16.5px;line-height:1.45}.term{margin-top:14px;padding:11px 16px;font-size:13.500px;line-height:1.5}.term+.cta{margin-top:14px}}
+@media (max-width:820px){#profil h2{font-size:26px}.term{margin-top:14px;padding:12px 14px;font-size:13px;line-height:1.45}.term div{grid-template-columns:6.4em 1fr;gap:8px}#profil h2+p{font-size:16px}.term+.cta{margin-top:14px}}

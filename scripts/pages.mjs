@@ -17,7 +17,7 @@ const T = {
       'Décrivez-le en une phrase', 'Exemple : trier 200 factures par semaine', 'Envoyer sur WhatsApp', 'Envoyer par e-mail', 'Bonjour Otmane, mon besoin : '],
     start: 'Décrire mon projet',
     cv: ['Télécharger le CV', '/cv/CV_Otmane_Douimi_FR.pdf'],
-    profile: ['Plus de 8 ans à mettre des systèmes en production.', 'Du machine learning aux agents LLM, je conçois et je développe. Je suis référent technique du domaine Smart Automation à la Digital Factory d’Attijariwafa Bank, où j’ai architecturé de bout en bout la plateforme interne de RPA et d’IA.', 'Je travaille en français, en anglais et en arabe.'],
+    profile: ['À propos', 'Votre équipe a mieux à faire que du copier-coller.', 'Je conçois les robots et les agents IA qui prennent le relais. Data scientist de formation, développeur RPA puis architecte IA, je parle au métier comme aux développeurs. Et je suis entrepreneur&nbsp;: je construis aussi mes propres produits.', 'otmane --version', [['version', '3.0, architecte IA'], ['changelog', '1.0 data scientist, 2.0 développeur RPA'], ['uptime', 'plus de 8 ans'], ['secteurs', 'banque, finance, télécoms'], ['en_prod', 'plus de 60 robots, 2 SaaS'], ['langues', 'français, anglais, arabe'], ['bug_connu', 'automatise tout ce qui se répète']], 'Confier une tâche'],
     xp: 'Expérience professionnelle',
     jobs: [
       ['Attijariwafa Bank', 'Architecte IA, Smart Automation', '2021 à aujourd’hui, Casablanca', ['Plateforme RPA et IA cloud-native conçue et construite en interne : <b>plus de 60 robots en production</b>.', 'Services LLM, RAG et OCR mutualisés, reliés au core banking par des API réutilisables.', 'Mise en production d’un robot ramenée de <b>6 à moins de 2 semaines</b>.', 'Sécurité, disponibilité et revues de conception entre squads.'], 'LLM, RAG, Python, Java, Kafka, Kubernetes, Keycloak'],
@@ -51,7 +51,7 @@ const T = {
       'Describe it in one sentence', 'Example: sort 200 invoices a week', 'Send on WhatsApp', 'Send by email', 'Hello Otmane, what I need: '],
     start: 'Describe my project',
     cv: ['Download my CV', '/cv/CV_Otmane_Douimi_EN.pdf'],
-    profile: ['More than 8 years of putting systems into production.', 'From machine learning to LLM agents, I design and I build. I am the technical lead for Smart Automation at Attijariwafa Bank’s Digital Factory, where I architected the in-house RPA and AI platform end to end.', 'I work in French, English and Arabic.'],
+    profile: ['About me', 'Your team has better things to do than copy and paste.', 'I design the robots and AI agents that take over. Trained as a data scientist, then an RPA developer and now an AI architect, I speak to business teams as easily as to developers. I am an entrepreneur too: I build my own products.', 'otmane --version', [['version', '3.0, AI architect'], ['changelog', '1.0 data scientist, 2.0 RPA developer'], ['uptime', 'more than 8 years'], ['sectors', 'banking, finance, telecoms'], ['in_prod', 'more than 60 robots, 2 SaaS'], ['languages', 'French, English, Arabic'], ['known_bug', 'automates anything done twice']], 'Hand me a task'],
     xp: 'Professional experience',
     jobs: [
       ['Attijariwafa Bank', 'AI architect, Smart Automation', '2021 to present, Casablanca', ['Cloud-native RPA and AI platform, designed and built in-house: <b>more than 60 robots in production</b>.', 'Shared LLM, RAG and OCR services, linked to core banking through reusable APIs.', 'Time to put a robot into production cut from <b>6 weeks to under 2</b>.', 'Security, availability and design reviews across squads.'], 'LLM, RAG, Python, Java, Kafka, Kubernetes, Keycloak'],
@@ -130,7 +130,7 @@ ${chap('projet', 'offer', '#fbe6cd', '#2a1406', txt(`<h2>${t.offer[0]}</h2><p>${
         <label class="say">${t.offer[4]}<textarea name="text" rows="2" maxlength="600" placeholder="${t.offer[5]}"></textarea></label>
         <p class="cta"><button class="btn" type="submit">${t.offer[6]}</button><button class="btn btn--line" type="button" id="bymail">${t.offer[7]}</button></p>
       </form>`, 1))}
-${chap('profil', 'eight', '#e6ede8', '#10201c', txt(`<h2>${t.profile[0]}</h2><p>${t.profile[1]}</p><p>${t.profile[2]}</p>`))}
+${chap('profil', 'eight', '#e6ede8', '#10201c', txt(`<p class="kind">${t.profile[0]}</p><h2>${t.profile[1]}</h2><p>${t.profile[2]}</p><div class="term"><p>${t.profile[3]}</p><dl>${t.profile[4].map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div><p class="cta"><a class="btn" href="#projet">${t.profile[5]}</a></p>`))}
 ${chap('projets', 'octopus', '#0b6f6b', '#f1fffb', txt(`<p class="kind">${t.projects}</p><h2 class="big">Doctopus</h2><p>${t.doctopus[0]}</p><p class="stack">${t.doctopus[1]}</p><p class="cta">${ext('https://www.mydoctopus.tech', t.doctopus[2])}</p>`))}
 ${chap('agent', 'agent', '#bfeedd', '#0c2b26', txt(`<p class="kind">${t.projects}, Doctopus</p><h2>${t.agent[0]}</h2><p>${t.agent[1]}</p><dl class="loop">${t.agent[2].map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`))}
 ${chap('winandwin', 'wheel', '#ffc629', '#231700', txt(`<p class="kind">${t.projects}</p><h2 class="big">Win &amp; Win</h2><p>${t.win[0]}</p><p class="stack">${t.win[1]}</p><p class="cta"><button type="button" class="btn" id="spin">${t.win[2]}</button>${ext('https://www.winandwin.club', t.win[3], 'btn btn--line')}</p>`))}
